@@ -252,7 +252,7 @@ MonoBehaviour:
   indicator: {fileID: 1373712105}
   beaton: {fileID: 2100000, guid: 3de030d54d172864983886c2218a3ea0, type: 2}
   beatoff: {fileID: 2100000, guid: 44bf4870d8f050040ad5e86633d3ddc2, type: 2}
-  beatProbability: 50
+  beatProbability: 25
 --- !u!114 &1373712107
 MonoBehaviour:
   m_ObjectHideFlags: 0
