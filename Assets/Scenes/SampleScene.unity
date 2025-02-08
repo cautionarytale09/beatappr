@@ -248,8 +248,11 @@ MonoBehaviour:
   m_EditorClassIdentifier: 
   beatenabled: 0
   beatLength: 1
-  beatInterval: 0.5
+  beatInterval: 0.125
   indicator: {fileID: 1373712105}
+  beaton: {fileID: 2100000, guid: 3de030d54d172864983886c2218a3ea0, type: 2}
+  beatoff: {fileID: 2100000, guid: 44bf4870d8f050040ad5e86633d3ddc2, type: 2}
+  beatProbability: 50
 --- !u!114 &1373712107
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -262,11 +265,11 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: f55ca9067359cad4885b29b6b94d8eb4, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  indicatorRnd: {fileID: 0}
-  timer: {fileID: 0}
+  indicatorRnd: {fileID: 1373712106}
+  timer: {fileID: 1373712108}
   score: 0
-  timerBonus: 0
-  scoreBonus: 0
+  timerBonus: 5
+  scoreBonus: 5
 --- !u!114 &1373712108
 MonoBehaviour:
   m_ObjectHideFlags: 0
