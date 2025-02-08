@@ -9,15 +9,13 @@ public class RandomGen : MonoBehaviour
     public float beatInterval;
     float rndNum;
     public GameObject indicator;
-    MeshRenderer gameObjectRenderer;
-    Material beaton;
-    Material beatoff;
+    SpriteRenderer gameObjectRenderer;
+    public Material beaton;
+    public Material beatoff;
     // Start is called before the first frame update
     void Start()
     {
-        beaton = new Material(Shader.Find("BeatOn"));
-        beatoff = new Material(Shader.Find("BeatOff"));
-        gameObjectRenderer = indicator.GetComponent<MeshRenderer>();
+        gameObjectRenderer = indicator.GetComponent<SpriteRenderer>();
         InvokeRepeating("ChooseRND", 0f, beatInterval);
     }
 
