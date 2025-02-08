@@ -11,8 +11,8 @@ public class RandomGen : MonoBehaviour
     float rndNum;
     public GameObject indicator;
     SpriteRenderer gameObjectRenderer;
-    public Material beaton;
-    public Material beatoff;
+    public Color beaton;
+    public Color beatoff;
     public float beatProbability;
     // Start is called before the first frame update
     void Start()
@@ -27,12 +27,12 @@ public class RandomGen : MonoBehaviour
     {
         if (rndNum == 1.0f){
             beatenabled = true;
-            gameObjectRenderer.material = beaton;
+            gameObjectRenderer.color = beaton;
             new WaitForSeconds(beatLength);
-            gameObjectRenderer.material = beatoff;
+            gameObjectRenderer.color = beatoff;
             beatenabled = true;
         } else{
-            gameObjectRenderer.material = beatoff;
+            gameObjectRenderer.color = beatoff;
             beatenabled = false;
         }
     }
