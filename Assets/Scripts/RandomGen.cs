@@ -30,7 +30,7 @@ public class RandomGen : MonoBehaviour
             gameObjectRenderer.material = beaton;
             new WaitForSeconds(beatLength);
             gameObjectRenderer.material = beatoff;
-            beatenabled = false;
+            beatenabled = true;
         } else{
             gameObjectRenderer.material = beatoff;
             beatenabled = false;
