@@ -34,6 +34,12 @@ public class TapDetection : MonoBehaviour
         if (indicatorRnd.beatenabled){
             timer.timer = timer.timer + timerBonus;
             score = score + scoreBonus;
+        } else{
+            BadTap();
         }
+    }
+
+    void BadTap(){
+        Time.timeScale = 0;
     }
 }
