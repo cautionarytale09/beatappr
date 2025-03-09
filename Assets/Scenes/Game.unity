@@ -1481,6 +1481,7 @@ MonoBehaviour:
   death: {fileID: 1373712111}
   highScore: 0
   saveScript: {fileID: 1373712113}
+  key: 32
 --- !u!114 &1373712108
 MonoBehaviour:
   m_ObjectHideFlags: 0

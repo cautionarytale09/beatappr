@@ -14,6 +14,7 @@ public class TapDetection : MonoBehaviour
     public Death death;
     public float highScore; 
     public Save saveScript;
+    public KeyCode key;
     // Start is called before the first frame update
     void Start()
     {
@@ -32,8 +33,13 @@ public class TapDetection : MonoBehaviour
                 TapDetected();
             }
         }
+        if (Input.GetKeyDown(key)){
+            TapDetected();
+        }
+        if (Input.GetMouseButtonDown(0)){
+            TapDetected();
+        }
     }
-
     void TapDetected(){
         if (indicatorRnd.beatenabled){
             if (indicatorRnd.scored == false){
