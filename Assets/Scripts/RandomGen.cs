@@ -14,6 +14,7 @@ public class RandomGen : MonoBehaviour
     public Color beaton;
     public Color beatoff;
     public float beatProbability;
+    public bool scored = false;
     // Start is called before the first frame update
     void Start()
     {
@@ -26,7 +27,10 @@ public class RandomGen : MonoBehaviour
     {
         if (rndNum == 1.0f){
             StartCoroutine(enumerator());
-        } 
+        }
+        if (scored == true || beatenabled == false){
+            spriteRenderer.color = beatoff;
+        }
     }
 
     void ChooseRND(){
@@ -36,6 +40,7 @@ public class RandomGen : MonoBehaviour
 
     IEnumerator enumerator(){
         beatenabled = true;
+        scored = false;
         spriteRenderer.color = beaton;
         // Debug.Log(beaton);
         yield return new WaitForSeconds(beatLength);
