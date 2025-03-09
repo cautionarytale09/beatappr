@@ -8,13 +8,13 @@ public class Death : MonoBehaviour
     public Timer timerScript;
     string message;
     public float TimerDefault;
-    public Canvas deathCanvas;
+    public GameObject deathCanvas;
     public GameObject indicator;
     public TimeManager timeManager;
     // Start is called before the first frame update
     void Start()
     {
-        deathCanvas.enabled = false;
+        deathCanvas.active = false;
         StartCoroutine(timeManager.StandardSpeed());
     }
 
@@ -26,10 +26,10 @@ public class Death : MonoBehaviour
 
     public void OnDeath(){
         // StartCoroutine(timeManager.FreezeTime());
-        deathCanvas.enabled = true;
+        deathCanvas.active = true;
         indicator.active = false;
         timerScript.timerEnabled = false;
-        // indicator.enabled = false;
+        // indicator.active = false;
     }
     
     public void Restart(){
@@ -37,8 +37,8 @@ public class Death : MonoBehaviour
         
         tapDetectionScript.score = 0;
         timerScript.runTimer = 0f;
-        // indicator.enabled = true;
-        deathCanvas.enabled = false;
+        // indicator.active = true;
+        deathCanvas.active = false;
         indicator.active = true;
         timerScript.timer = TimerDefault;
         timerScript.timerEnabled = true;
