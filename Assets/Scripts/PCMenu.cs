@@ -7,11 +7,15 @@ public class PCMenu : MonoBehaviour
     public DevicePlatform devicePlatformScript;
     public GameObject pcCanvas;
     public GameObject standardCanvas;
+    public bool autoPcMode;
     // Start is called before the first frame update
     void Start()
     {
-        pcCanvas.active = true;
-        standardCanvas.active = false;
+        if (autoPcMode == true){
+            pcCanvas.active = true;
+        } else{
+            standardCanvas.active = false;
+        }
     }
 
     // Update is called once per frame
