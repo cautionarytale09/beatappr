@@ -427,7 +427,6 @@ GameObject:
   - component: {fileID: 521761042}
   - component: {fileID: 521761043}
   - component: {fileID: 521761044}
-  - component: {fileID: 521761045}
   m_Layer: 0
   m_Name: Scripts
   m_TagString: Untagged
@@ -471,28 +470,14 @@ MonoBehaviour:
   m_GameObject: {fileID: 521761040}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: 12d0e9233ee53094bbb3f122a3cf5624, type: 3}
+  m_Script: {fileID: 11500000, guid: d78102370c2cf9b419e41bec5d59ee93, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  pc: 1
-  fakePlatform: 7
-  platform: 7
---- !u!114 &521761045
-MonoBehaviour:
-  m_ObjectHideFlags: 0
-  m_CorrespondingSourceObject: {fileID: 0}
-  m_PrefabInstance: {fileID: 0}
-  m_PrefabAsset: {fileID: 0}
-  m_GameObject: {fileID: 521761040}
-  m_Enabled: 1
-  m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: fad697171732f1643a9f0b8bcc82069b, type: 3}
-  m_Name: 
-  m_EditorClassIdentifier: 
-  devicePlatformScript: {fileID: 521761044}
-  pcCanvas: {fileID: 883577286}
-  standardCanvas: {fileID: 958066199}
-  autoPcMode: 0
+  mobileCanvas: {fileID: 958066199}
+  pcCanavas: {fileID: 883577286}
+  pcRes: {x: 1920, y: 1080}
+  mobileRes: {x: 720, y: 1280}
+  res: {x: 0, y: 0}
 --- !u!1 &832144540
 GameObject:
   m_ObjectHideFlags: 0
