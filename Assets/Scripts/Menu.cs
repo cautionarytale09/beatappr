@@ -12,6 +12,8 @@ public class Menu : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
+        Screen.autorotateToLandscapeLeft = false;
+        Screen.autorotateToLandscapeRight = false;
         mobileCanvas.active = false;
         pcCanavas.active = true;
     }
