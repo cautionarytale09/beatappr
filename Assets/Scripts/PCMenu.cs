@@ -8,13 +8,17 @@ public class PCMenu : MonoBehaviour
     public GameObject pcCanvas;
     public GameObject standardCanvas;
     public bool autoPcMode;
+    
     // Start is called before the first frame update
     void Start()
     {
+        Debug.Log(Screen.currentResolution);
         if (autoPcMode == true){
             pcCanvas.active = true;
-        } else{
             standardCanvas.active = false;
+        } else{
+            pcCanvas.active = false;
+            standardCanvas.active = true;
         }
     }
 

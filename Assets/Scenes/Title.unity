@@ -475,7 +475,7 @@ MonoBehaviour:
   m_Name: 
   m_EditorClassIdentifier: 
   pc: 1
-  fakePlatform: 11
+  fakePlatform: 7
   platform: 7
 --- !u!114 &521761045
 MonoBehaviour:

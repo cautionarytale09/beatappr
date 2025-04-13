@@ -3,6 +3,7 @@ using System.Collections;
 using System.Collections.Generic;
 using Unity.VisualScripting;
 using UnityEngine;
+using System.Linq;
 
 public class NetworkVariables : MonoBehaviour
 {
@@ -16,17 +17,17 @@ public class NetworkVariables : MonoBehaviour
     // Start is called before the first frame update
     void Start()
     {
-        currentPlayerNum
+        
     }
 
     // Update is called once per frame
     void Update()
     {
-        Array.Sort(scores);
+        
         Array.Reverse(scores);
         scores[currentPlayerNum] = currentScore;
         for (int i = 0; i < playernum; i++){
-            if (scores[i] )
+            
         }
     }
 }
