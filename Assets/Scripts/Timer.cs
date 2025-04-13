@@ -1,5 +1,6 @@
 using System.Collections;
 using System.Collections.Generic;
+using TMPro;
 using UnityEngine;
 
 public class Timer : MonoBehaviour
@@ -9,6 +10,8 @@ public class Timer : MonoBehaviour
     public float interval;
     public bool timerEnabled = true;
     public TapDetection tapDetectionScript;
+    public TextMeshProUGUI runTimeTextM;
+    public TextMeshProUGUI runTimeTextD;
     // Start is called before the first frame update
     void Start()
     {
@@ -25,6 +28,8 @@ public class Timer : MonoBehaviour
         if (timer <= 0){
             tapDetectionScript.BadTap();
         }
+        runTimeTextM.text = runTimer.ToString();
+        runTimeTextD.text = runTimer.ToString();
     }
 
     void TimerFunction(){

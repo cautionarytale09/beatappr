@@ -269,7 +269,7 @@ GameObject:
   - component: {fileID: 120922924}
   - component: {fileID: 120922923}
   m_Layer: 5
-  m_Name: HighScoreTime
+  m_Name: HighScoreTimeD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1917,6 +1917,8 @@ MonoBehaviour:
   interval: 0.25
   timerEnabled: 1
   tapDetectionScript: {fileID: 1373712107}
+  runTimeTextM: {fileID: 1868249088}
+  runTimeTextD: {fileID: 120922924}
 --- !u!212 &1373712109
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2527,7 +2529,7 @@ GameObject:
   - component: {fileID: 1868249088}
   - component: {fileID: 1868249090}
   m_Layer: 5
-  m_Name: HighScoreTime
+  m_Name: HighScoreTimeM
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
