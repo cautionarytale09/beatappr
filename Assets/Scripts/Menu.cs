@@ -1,0 +1,32 @@
+using System.Collections;
+using System.Collections.Generic;
+using UnityEngine;
+
+public class Menu : MonoBehaviour
+{
+    public GameObject mobileCanvas;
+    public GameObject pcCanavas;
+    public Vector2 pcRes;
+    public Vector2 mobileRes;
+    public Vector2 res;
+    // Start is called before the first frame update
+    void Start()
+    {
+        mobileCanvas.active = false;
+        pcCanavas.active = true;
+    }
+
+    // Update is called once per frame
+    void Update()
+    {
+        Debug.Log(Screen.currentResolution);
+        res = new Vector2(Screen.currentResolution.width, Screen.currentResolution.height);
+        if (Vector2.Distance(mobileRes, res) < Vector2.Distance(pcRes, res)){
+            pcCanavas.active = false;
+            mobileCanvas.active = true;
+        } else{
+            mobileCanvas.active = false;
+            pcCanavas.active = true;
+        }
+    }
+}
