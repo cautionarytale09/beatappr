@@ -459,6 +459,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9111a78318781154996c96721a6f2119, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  saveScript: {fileID: 0}
+  colourBlindToggleM: {fileID: 0}
+  colourBlindToggleD: {fileID: 0}
+  menuScript: {fileID: 0}
 --- !u!114 &323339237
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2008,6 +2012,7 @@ MonoBehaviour:
   timeManager: {fileID: 1373712112}
   colourHelper: {fileID: 1516312926}
   colourHelperActive: 1
+  saveScript: {fileID: 1373712113}
 --- !u!114 &1373712112
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2285,6 +2290,7 @@ MonoBehaviour:
   pcRes: {x: 1920, y: 1080}
   mobileRes: {x: 720, y: 1280}
   res: {x: 0, y: 0}
+  mobile: 0
 --- !u!1 &1657650767
 GameObject:
   m_ObjectHideFlags: 0

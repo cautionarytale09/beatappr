@@ -1882,10 +1882,10 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 9111a78318781154996c96721a6f2119, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
-  saveScript: {fileID: 0}
-  colourBlindToggleM: {fileID: 0}
-  colourBlindToggleD: {fileID: 0}
-  menuScript: {fileID: 0}
+  saveScript: {fileID: 521761043}
+  colourBlindToggleM: {fileID: 2101923755}
+  colourBlindToggleD: {fileID: 1408132386}
+  menuScript: {fileID: 521761044}
 --- !u!114 &1406141363
 MonoBehaviour:
   m_ObjectHideFlags: 0
