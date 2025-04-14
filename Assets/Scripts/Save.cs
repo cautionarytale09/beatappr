@@ -7,4 +7,12 @@ public class Save : MonoBehaviour
     public float LoadScore(){
         return PlayerPrefs.GetFloat("highscore");
     }
+
+    public void SaveHelperSettings(int option){
+        PlayerPrefs.SetInt("colourblind", option);
+    }
+
+    public int LoadHelperSettings(){
+        return PlayerPrefs.GetInt("colourblind");
+    }
 }

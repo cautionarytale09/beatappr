@@ -62,7 +62,7 @@ public class TapDetection : MonoBehaviour
     // public void LoadData( ){
     //     this.highScoreTime = data.BestScoreTime;
     //     this.highScoreScore = data.BestScoreScore;
-    //     // FileDataHandler.Save(data);
+    // FileDataHandler.Save(data);
     // }
 
     // public void SaveData(ref GameData data){

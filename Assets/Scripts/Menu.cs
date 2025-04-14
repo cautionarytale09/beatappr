@@ -9,6 +9,7 @@ public class Menu : MonoBehaviour
     public Vector2 pcRes;
     public Vector2 mobileRes;
     public Vector2 res;
+    public bool mobile;
     // Start is called before the first frame update
     void Start()
     {
@@ -16,6 +17,7 @@ public class Menu : MonoBehaviour
         Screen.autorotateToLandscapeRight = false;
         mobileCanvas.active = false;
         pcCanavas.active = true;
+        mobile = false;
     }
 
     // Update is called once per frame
@@ -26,9 +28,11 @@ public class Menu : MonoBehaviour
         if (Vector2.Distance(mobileRes, res) < Vector2.Distance(pcRes, res)){
             pcCanavas.active = false;
             mobileCanvas.active = true;
+            mobile = true;
         } else{
             mobileCanvas.active = false;
             pcCanavas.active = true;
+            mobile = false;
         }
     }
 }

@@ -13,11 +13,17 @@ public class Death : MonoBehaviour
     public TimeManager timeManager;
     public GameObject colourHelper;
     public bool colourHelperActive;
+    public Save saveScript;
     // Start is called before the first frame update
     void Start()
     {
         deathCanvas.active = false;
         StartCoroutine(timeManager.StandardSpeed());
+        if (saveScript.LoadHelperSettings() ==  1){
+            colourHelperActive = true;
+        } else{
+            colourHelperActive = false;
+        }
     }
 
     // Update is called once per frame
