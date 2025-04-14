@@ -15,6 +15,8 @@ public class RandomGen : MonoBehaviour
     public Color beatoff;
     public float beatProbability;
     public bool scored = false;
+    public GameObject beatCheck;
+    public GameObject beatCross;
     // Start is called before the first frame update
     void Start()
     {
@@ -30,6 +32,8 @@ public class RandomGen : MonoBehaviour
         }
         if (scored == true || beatenabled == false){
             spriteRenderer.color = beatoff;
+            beatCheck.active = false;
+            beatCross.active = true;
         }
     }
 
@@ -39,6 +43,8 @@ public class RandomGen : MonoBehaviour
     }
 
     IEnumerator enumerator(){
+        beatCross.active = false;
+        beatCheck.active = true;
         beatenabled = true;
         scored = false;
         spriteRenderer.color = beaton;
@@ -46,5 +52,7 @@ public class RandomGen : MonoBehaviour
         yield return new WaitForSeconds(beatLength);
         spriteRenderer.color = beatoff;
         beatenabled = false;
+        beatCheck.active = false;
+        beatCross.active = true;
     }
 }

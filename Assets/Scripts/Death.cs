@@ -11,6 +11,8 @@ public class Death : MonoBehaviour
     public GameObject deathCanvas;
     public GameObject indicator;
     public TimeManager timeManager;
+    public GameObject colourHelper;
+    public bool colourHelperActive;
     // Start is called before the first frame update
     void Start()
     {
@@ -21,7 +23,9 @@ public class Death : MonoBehaviour
     // Update is called once per frame
     void Update()
     {
-        
+        if (colourHelperActive == false){
+            colourHelper.active = false;
+        }
     }
 
     public void OnDeath(){
@@ -29,16 +33,17 @@ public class Death : MonoBehaviour
         deathCanvas.active = true;
         indicator.active = false;
         timerScript.timerEnabled = false;
+        colourHelper.active = false;
         // indicator.active = false;
     }
     
     public void Restart(){
         // StartCoroutine(timeManager.StandardSpeed());
-        
+        deathCanvas.active = false;
         tapDetectionScript.score = 0;
         timerScript.runTimer = 0f;
         // indicator.active = true;
-        deathCanvas.active = false;
+        colourHelper.active = true;
         indicator.active = true;
         timerScript.timer = TimerDefault;
         timerScript.timerEnabled = true;
