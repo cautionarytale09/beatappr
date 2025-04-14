@@ -28,8 +28,8 @@ public class Timer : MonoBehaviour
         if (timer <= 0){
             tapDetectionScript.BadTap();
         }
-        runTimeTextM.text = runTimer.ToString();
-        runTimeTextD.text = runTimer.ToString();
+        runTimeTextM.text = "Run Time:\n" + runTimer.ToString();
+        runTimeTextD.text = "Run Time:\n" + runTimer.ToString();
     }
 
     void TimerFunction(){

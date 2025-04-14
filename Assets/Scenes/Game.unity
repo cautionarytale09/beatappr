@@ -1619,7 +1619,7 @@ GameObject:
   - component: {fileID: 1310390824}
   - component: {fileID: 1310390823}
   m_Layer: 5
-  m_Name: RunTimer
+  m_Name: RunTimerM
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -1698,7 +1698,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
@@ -1917,8 +1917,8 @@ MonoBehaviour:
   interval: 0.25
   timerEnabled: 1
   tapDetectionScript: {fileID: 1373712107}
-  runTimeTextM: {fileID: 1868249088}
-  runTimeTextD: {fileID: 120922924}
+  runTimeTextM: {fileID: 1310390823}
+  runTimeTextD: {fileID: 1657650769}
 --- !u!212 &1373712109
 SpriteRenderer:
   m_ObjectHideFlags: 0
@@ -2260,7 +2260,7 @@ GameObject:
   - component: {fileID: 1657650770}
   - component: {fileID: 1657650769}
   m_Layer: 5
-  m_Name: RunTimer
+  m_Name: RunTimerD
   m_TagString: Untagged
   m_Icon: {fileID: 0}
   m_NavMeshLayer: 0
@@ -2339,7 +2339,7 @@ MonoBehaviour:
   m_fontSizeMin: 18
   m_fontSizeMax: 72
   m_fontStyle: 0
-  m_HorizontalAlignment: 1
+  m_HorizontalAlignment: 2
   m_VerticalAlignment: 256
   m_textAlignment: 65535
   m_characterSpacing: 0
