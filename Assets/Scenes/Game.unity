@@ -2013,6 +2013,7 @@ MonoBehaviour:
   colourHelper: {fileID: 1516312926}
   colourHelperActive: 1
   saveScript: {fileID: 1373712113}
+  resetTimeOnRestart: 1
 --- !u!114 &1373712112
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -2025,6 +2026,7 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: 8ed29b7d91adfcf4d9d3541b12c56585, type: 3}
   m_Name: 
   m_EditorClassIdentifier: 
+  startTimescaleReset: 1
 --- !u!114 &1373712113
 MonoBehaviour:
   m_ObjectHideFlags: 0

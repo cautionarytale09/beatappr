@@ -14,6 +14,7 @@ public class Death : MonoBehaviour
     public GameObject colourHelper;
     public bool colourHelperActive;
     public Save saveScript;
+    public bool resetTimeOnRestart;
     // Start is called before the first frame update
     void Start()
     {
@@ -53,6 +54,8 @@ public class Death : MonoBehaviour
         indicator.active = true;
         timerScript.timer = TimerDefault;
         timerScript.timerEnabled = true;
-        timerScript.AddRepeat();
+        if (resetTimeOnRestart == true){
+            timeManager.StandardSpeed();
+        }
     }
 }
