@@ -12,6 +12,7 @@ public class SwitchScene : MonoBehaviour
     public Menu menuScript;
 
     void Start(){
+        colourBlindToggleD.isOn = false;
         if(saveScript.LoadHelperSettings() == 1){
             colourBlindToggleM.isOn = true;
             colourBlindToggleD.isOn = true;

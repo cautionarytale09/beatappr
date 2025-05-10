@@ -13,6 +13,8 @@ public class Death : MonoBehaviour
     public TimeManager timeManager;
     public GameObject colourHelper;
     public bool colourHelperActive;
+    public GameObject colourTick;
+    public GameObject colourCross;
     public Save saveScript;
     public bool resetTimeOnRestart;
     // Start is called before the first frame update
@@ -51,6 +53,8 @@ public class Death : MonoBehaviour
         timerScript.runTimer = 0f;
         // indicator.active = true;
         colourHelper.active = true;
+        colourCross.active = false;
+        colourTick.active = false;
         indicator.active = true;
         timerScript.timer = TimerDefault;
         timerScript.timerEnabled = true;

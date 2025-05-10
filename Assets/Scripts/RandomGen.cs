@@ -11,6 +11,7 @@ public class RandomGen : MonoBehaviour
     float rndNum;
     public GameObject indicator;
     public SpriteRenderer spriteRenderer;
+    public Save saveScript;
     public Color beaton;
     public Color beatoff;
     public float beatProbability;
@@ -32,8 +33,10 @@ public class RandomGen : MonoBehaviour
         }
         if (scored == true || beatenabled == false){
             spriteRenderer.color = beatoff;
-            beatCheck.active = false;
-            beatCross.active = true;
+            if (saveScript.LoadHelperSettings() ==  1){
+                beatCheck.active = false;
+                beatCross.active = true;
+            }
         }
     }
 
@@ -48,11 +51,17 @@ public class RandomGen : MonoBehaviour
         beatenabled = true;
         scored = false;
         spriteRenderer.color = beaton;
+        if (saveScript.LoadHelperSettings() ==  1){
+            beatCheck.active = true;
+            beatCross.active = false;
+        }
         // Debug.Log(beaton);
         yield return new WaitForSeconds(beatLength);
         spriteRenderer.color = beatoff;
         beatenabled = false;
-        beatCheck.active = false;
-        beatCross.active = true;
+        if (saveScript.LoadHelperSettings() ==  1){
+            beatCheck.active = false;
+            beatCross.active = true;
+        }
     }
 }
