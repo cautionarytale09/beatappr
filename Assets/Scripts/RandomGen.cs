@@ -18,11 +18,17 @@ public class RandomGen : MonoBehaviour
     public bool scored = false;
     public GameObject beatCheck;
     public GameObject beatCross;
+    bool colourHelperEnabled;
     // Start is called before the first frame update
     void Start()
     {
         Time.timeScale = 1.0f;
         InvokeRepeating("ChooseRND", 0f, beatInterval);
+        if (saveScript.LoadHelperSettings() == 0){
+            colourHelperEnabled = false;
+        } else{
+            colourHelperEnabled = true;
+        }
     }
 
     // Update is called once per frame
@@ -33,7 +39,7 @@ public class RandomGen : MonoBehaviour
         }
         if (scored == true || beatenabled == false){
             spriteRenderer.color = beatoff;
-            if (saveScript.LoadHelperSettings() ==  1){
+            if (colourHelperEnabled == true){
                 beatCheck.active = false;
                 beatCross.active = true;
             }
@@ -46,12 +52,10 @@ public class RandomGen : MonoBehaviour
     }
 
     IEnumerator enumerator(){
-        beatCross.active = false;
-        beatCheck.active = true;
         beatenabled = true;
         scored = false;
         spriteRenderer.color = beaton;
-        if (saveScript.LoadHelperSettings() ==  1){
+        if (colourHelperEnabled == true){
             beatCheck.active = true;
             beatCross.active = false;
         }
@@ -59,7 +63,7 @@ public class RandomGen : MonoBehaviour
         yield return new WaitForSeconds(beatLength);
         spriteRenderer.color = beatoff;
         beatenabled = false;
-        if (saveScript.LoadHelperSettings() ==  1){
+        if (colourHelperEnabled == true){
             beatCheck.active = false;
             beatCross.active = true;
         }

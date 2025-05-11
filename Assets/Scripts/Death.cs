@@ -27,15 +27,13 @@ public class Death : MonoBehaviour
         } else{
             colourHelperActive = false;
         }
-    }
-
-    // Update is called once per frame
-    void Update()
-    {
         if (colourHelperActive == false){
             colourHelper.active = false;
         }
     }
+
+    // Update is called once per frame
+    void Update(){}
 
     public void OnDeath(){
         // StartCoroutine(timeManager.FreezeTime());
@@ -51,10 +49,11 @@ public class Death : MonoBehaviour
         deathCanvas.active = false;
         tapDetectionScript.score = 0;
         timerScript.runTimer = 0f;
-        // indicator.active = true;
-        colourHelper.active = true;
-        colourCross.active = false;
-        colourTick.active = false;
+        if (colourHelperActive == true){
+            colourHelper.active = true;
+        } else{
+            colourHelper.active = false;
+        }
         indicator.active = true;
         timerScript.timer = TimerDefault;
         timerScript.timerEnabled = true;
