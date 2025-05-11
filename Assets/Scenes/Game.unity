@@ -1879,6 +1879,7 @@ MonoBehaviour:
   beatInterval: 0.125
   indicator: {fileID: 1373712105}
   spriteRenderer: {fileID: 1373712109}
+  saveScript: {fileID: 1373712113}
   beaton: {r: 0.2, g: 0.6, b: 0.2, a: 1}
   beatoff: {r: 0.9019608, g: 0, b: 0, a: 1}
   beatProbability: 25
@@ -2012,6 +2013,8 @@ MonoBehaviour:
   timeManager: {fileID: 1373712112}
   colourHelper: {fileID: 1516312926}
   colourHelperActive: 1
+  colourTick: {fileID: 2066700751}
+  colourCross: {fileID: 1667763716}
   saveScript: {fileID: 1373712113}
   resetTimeOnRestart: 1
 --- !u!114 &1373712112
