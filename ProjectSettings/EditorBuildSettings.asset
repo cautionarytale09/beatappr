@@ -17,5 +17,8 @@ EditorBuildSettings:
   - enabled: 0
     path: Assets/Scenes/TitleDesktop.unity
     guid: 6de61a9945d2a024aaf0bf919477a481
+  - enabled: 1
+    path: Assets/Scenes/Leaderboard.unity
+    guid: 1c1b6fbbc77ab69439e8eaa010ad2c3b
   m_configObjects:
     com.unity.adaptiveperformance.simulator.provider_settings: {fileID: 11400000, guid: bdb87a56fd6de8d4fa574ecde13e824c, type: 2}
