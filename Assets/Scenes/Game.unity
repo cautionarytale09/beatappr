@@ -1902,7 +1902,7 @@ MonoBehaviour:
   indicatorRnd: {fileID: 1373712106}
   timer: {fileID: 1373712108}
   score: 0
-  timerBonus: 2
+  timerBonus: 5
   scoreBonus: 5
   death: {fileID: 1373712111}
   highScore: 0
