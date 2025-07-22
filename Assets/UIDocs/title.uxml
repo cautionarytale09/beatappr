@@ -1,0 +1,9 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" xmlns:uie="UnityEditor.UIElements">
+    <ui:VisualElement style="flex-grow: 1; justify-content: flex-start; align-items: center;">
+        <ui:Label tabindex="-1" text="Beatappr!" parse-escape-sequences="true" display-tooltip-when-elided="true" name="GameNameText" style="font-size: 36px; -unity-text-align: upper-center;" />
+        <ui:Button text="Play" parse-escape-sequences="true" display-tooltip-when-elided="true" name="PlayButton" style="background-color: rgb(142, 198, 150); width: 60%; justify-content: flex-start;" />
+    </ui:VisualElement>
+    <ui:VisualElement style="flex-grow: 1; align-items: stretch;">
+        <ui:Vector4Field label="Vec4 Field" />
+    </ui:VisualElement>
+</ui:UXML>
